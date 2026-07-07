@@ -1,0 +1,12 @@
+﻿# Planilhas com dados reais
+*.xlsx
+*.xlsb
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
